@@ -2,7 +2,8 @@ import "../styles/experience.css";
 
 export default function Experience() {
   return (
-    <section className="experience">
+    <section id="experience" className="experience">
+
       <h2>Experience & Education</h2>
       <div className="exp-underline"></div>
 
@@ -19,25 +20,39 @@ export default function Experience() {
               <span className="dot blue"></span>
 
               <div className="timeline-content">
-                <h4>Project Experience</h4>
-                <span className="date">01/2025 – Present</span>
+                <h4>Associate Analyst (SAP)</h4>
+                <p className="place">Deloitte</p>
+                <span className="date">Jan 2026 – Present</span>
 
                 <ul>
                   <li>
-                    Built and deployed static and dynamic web applications
-                    using React, Node.js, and MongoDB.
+                    Working as a full-time Associate Analyst in SAP, contributing
+                    to enterprise-level business processes and system workflows.
                   </li>
                   <li>
-                    Integrated REST APIs, authentication, authorization,
-                    and payment gateways.
+                    Gained hands-on experience with structured corporate environments,
+                    documentation standards, and real-world project execution.
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div className="timeline-item">
+              <span className="dot blue"></span>
+
+              <div className="timeline-content">
+                <h4>SAP Analyst Intern</h4>
+                <p className="place">Deloitte</p>
+                <span className="date">Jul 2025 – Jan 2026</span>
+
+                <ul>
+                  <li>
+                    Completed a structured internship focused on SAP fundamentals,
+                    enterprise systems, and business process understanding.
                   </li>
                   <li>
-                    Supported containerized and cloud deployments using
-                    Docker, AWS, and Nginx.
-                  </li>
-                  <li>
-                    Assisted junior learners with coding interviews and
-                    DSA preparation.
+                    Transitioned successfully from internship to full-time role
+                    based on performance and learning outcomes.
                   </li>
                 </ul>
               </div>
@@ -57,9 +72,15 @@ export default function Experience() {
               <span className="dot purple"></span>
 
               <div className="timeline-content">
-                <h4>MERN Stack Development</h4>
-                <p className="place">Brototype, Kochi, Kerala</p>
-                <span className="date purple-text">2025 – 2026</span>
+                <h4>
+                  Bachelor of Technology (B.Tech) – Information Technology
+                </h4>
+                <p className="place">
+                  GL Bajaj Institute of Technology and Management, Greater Noida
+                </p>
+                <span className="date purple-text">
+                  Aug 2022 – Oct 2025
+                </span>
               </div>
             </div>
 
@@ -68,12 +89,14 @@ export default function Experience() {
 
               <div className="timeline-content">
                 <h4>
-                  Bachelor of Science (BSc) – Forensic Science
+                  Diploma – Computer Engineering
                 </h4>
                 <p className="place">
-                  Yenepoya University / YIASCM College, Mangalore
+                  Jamia Millia Islamia, New Delhi
                 </p>
-                <span className="date purple-text">2020 – 2023</span>
+                <span className="date purple-text">
+                  Aug 2018 – Oct 2021
+                </span>
               </div>
             </div>
           </div>

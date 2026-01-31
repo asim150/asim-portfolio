@@ -2,7 +2,7 @@ import "../styles/skills.css";
 
 export default function Skills() {
   return (
-    <section className="skills">
+    <section  id ="skills" className="skills">
       <h2>Technical Skills</h2>
       <div className="skills-underline"></div>
 

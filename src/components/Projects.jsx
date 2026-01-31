@@ -5,7 +5,8 @@ import bookstore from "../assets/projects/bookstore.png";
 
 export default function Projects() {
   return (
-    <section className="projects">
+    <section id="projects" className="projects">
+
       <h2>Featured Projects</h2>
       <div className="projects-underline"></div>
 

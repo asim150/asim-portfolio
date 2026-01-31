@@ -19,29 +19,27 @@ export default function Hero() {
       setTimeout(() => {
         setIndex((prev) => (prev + 1) % roles.length);
         setVisible(true); // fade in
-      }, 800); // fade duration
-    }, 2800); // total time per role
+      }, 800);
+    }, 2800);
 
     return () => clearInterval(interval);
   }, []);
 
   return (
-    <section className="hero">
+    <section id="home" className="hero">
       <div className="spotlight"></div>
 
       <div className="hero-left">
         <div className="profile-ring">
-  <img src={profile} alt="profile" className="profile-img" />
-</div>
-
+          <img src={profile} alt="profile" className="profile-img" />
+        </div>
 
         {/* ROTATING ROLE */}
         <p className="open-line">Open to work as</p>
 
-<p className={`role fade ${visible ? "show" : "hide"}`}>
-  {roles[index]}
-</p>
-
+        <p className={`role fade ${visible ? "show" : "hide"}`}>
+          {roles[index]}
+        </p>
 
         <h1>
           Hi, I’m <br />
@@ -53,9 +51,15 @@ export default function Hero() {
           usability, and scalable backend systems.
         </p>
 
+        {/* ONLY RESUME BUTTON */}
         <div className="buttons">
-          <button className="btn primary">View Work</button>
-          <button className="btn secondary">Resume ⬇</button>
+          <a
+            href="/resume/Mohammad_Asim.pdf"
+            download
+            className="btn primary"
+          >
+            Resume ⬇
+          </a>
         </div>
       </div>
 

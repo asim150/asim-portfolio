@@ -2,39 +2,48 @@ import "../styles/about.css";
 
 export default function About() {
     return (
-        <section className="about">
+        <section id="about" className="about">
+
             <div className="about-container">
                 <h2>About Me</h2>
                 <div className="underline"></div>
 
                 <div className="about-text">
                     <p>
-                        Hi, glad you’re here. I’m an entry-level{" "}
-                        <span className="highlight-blue">Full-Stack Web Developer</span>{" "}
-                        who enjoys building modern web applications and learning how
-                        things work behind the scenes.
+                        Hi, I’m <span className="highlight-blue">Mohammad Asim</span>, an
+                        entry-level <span className="highlight-blue">Full-Stack Developer</span>{" "}
+                        who enjoys building practical, user-focused web applications and
+                        understanding how systems work end to end.
                     </p>
 
                     <p>
-                        I like turning ideas and designs into clean, responsive user
-                        interfaces and writing simple, efficient code. I’m always
-                        curious to learn new technologies and improve the way I build
-                        and structure applications.
+                        I work with technologies like{" "}
+                        <span className="highlight-purple">
+                            Python, Django, React, Node.js, and MySQL
+                        </span>, and I enjoy turning ideas into clean, responsive interfaces
+                        backed by efficient and scalable logic.
                     </p>
 
                     <p>
-                        I started my journey in{" "}
-                        <span className="highlight-purple">Forensic Science</span> and
-                        moved into Tech, which helped me develop a strong
-                        problem-solving mindset. I enjoy working with responsive
-                        design, basic data structures, and building real-world
-                        projects that solve practical problems.
+                        I’m currently working at{" "}
+                        <span className="highlight-purple">Deloitte</span> as an{" "}
+                        <span className="highlight-purple">Associate Analyst (SAP)</span>,
+                        where I completed my internship and transitioned into a full-time role.
+                        This experience has given me exposure to enterprise systems,
+                        structured workflows, and real-world business processes.
+                    </p>
+
+                    <p>
+                        Alongside my SAP role, I actively work on full-stack and Python-based
+                        projects and continue to strengthen my development skills.
+                        I’m <span className="highlight-blue">open to opportunities as a developer</span>,
+                        where I can apply my technical knowledge, problem-solving mindset,
+                        and passion for continuous learning.
                     </p>
                 </div>
 
                 <div className="divider"></div>
 
-                {/* QUOTE SECTION */}
                 {/* QUOTE SECTION */}
                 <div className="quote-section right">
                     <div className="quote-content">
@@ -47,11 +56,10 @@ export default function About() {
                         <p className="quote-author">— Robert Frost</p>
 
                         <p className="quote-subtext">
-                            A reminder to stay committed to the journey, keep moving forward,
-                            and finish what I’ve started — no matter how long the road feels.
+                            A reminder to stay consistent, keep learning, and keep moving
+                            forward — no matter how long the journey feels.
                         </p>
                     </div>
-
 
                     <div className="quote-icon">🍃</div>
                 </div>

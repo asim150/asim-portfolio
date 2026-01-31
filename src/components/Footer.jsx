@@ -8,7 +8,7 @@ export default function Footer() {
 
         <div className="footer-icons">
           <a
-            href="https://github.com/YOUR_GITHUB"
+            href="https://github.com/asim150"
             target="_blank"
             rel="noreferrer"
             aria-label="GitHub"
@@ -17,7 +17,7 @@ export default function Footer() {
           </a>
 
           <a
-            href="https://www.linkedin.com/in/YOUR_LINKEDIN"
+           href="https://www.linkedin.com/in/mohammad-asim-75a608195/"
             target="_blank"
             rel="noreferrer"
             aria-label="LinkedIn"
@@ -26,7 +26,7 @@ export default function Footer() {
           </a>
 
           <a
-            href="https://www.instagram.com/YOUR_INSTAGRAM"
+            href="https://www.instagram.com/asm_8_12"
             target="_blank"
             rel="noreferrer"
             aria-label="Instagram"
@@ -35,7 +35,7 @@ export default function Footer() {
           </a>
 
           <a
-            href="mailto:your-email@gmail.com"
+            href="mailto:your-asim15072003@gmail.com"
             aria-label="Email"
           >
             <i className="fas fa-envelope"></i>
@@ -44,7 +44,7 @@ export default function Footer() {
       </div>
 
       <div className="footer-bottom">
-        © 2026 Ebi. All rights reserved.
+        © 2026 Asim. All rights reserved.
       </div>
     </footer>
   );

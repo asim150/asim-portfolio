@@ -2,7 +2,8 @@ import "../styles/contact.css";
 
 export default function Contact() {
   return (
-    <section className="contact">
+    <section id="contact" className="contact">
+
       <h2>Get In Touch</h2>
       <div className="contact-underline"></div>
 
@@ -12,7 +13,7 @@ export default function Contact() {
         you!
       </p>
 
-      <a href="mailto:your-email@gmail.com" className="contact-btn">
+      <a href="mailto:your-asim15072003@gmail.com" className="contact-btn">
         Say Hello
       </a>
     </section>
