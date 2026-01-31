@@ -1,0 +1,97 @@
+.about {
+  background: #05070d;
+  padding: 10px 10px 60px;
+  color: #e5e7eb;
+}
+
+.about-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* TITLE */
+.about h2 {
+  text-align: center;
+  font-size: 34px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.underline {
+  width: 70px;
+  height: 3px;
+  background: #9ca3af;
+  margin: 0 auto 50px;
+  border-radius: 10px;
+}
+
+/* TEXT */
+.about-text p {
+  font-size: 17px;
+  line-height: 1.8;
+  margin-bottom: 26px;
+  color: #cbd5e1;
+}
+
+.highlight-blue {
+  color: #60a5fa;
+  font-weight: 500;
+}
+
+.highlight-purple {
+  color: #a78bfa;
+  font-weight: 500;
+}
+
+/* DIVIDER */
+.divider {
+  margin: 60px 0 40px;
+  height: 1px;
+  width: 100%;
+  background: linear-gradient(
+    to right,
+    transparent,
+    rgba(255, 255, 255, 0.15),
+    transparent
+  );
+}
+
+/* QUOTE SECTION */
+.quote-section {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.quote-content {
+  max-width: 720px;
+}
+
+.quote-title {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  color: #9ca3af;
+  margin-bottom: 10px;
+}
+
+.quote-text {
+  font-size: 18px;
+  font-style: italic;
+  line-height: 1.7;
+  color: #e5e7eb;
+}
+
+/* ICON ON RIGHT */
+.quote-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(34, 197, 94, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  flex-shrink: 0;
+}

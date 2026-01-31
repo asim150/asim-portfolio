@@ -1,0 +1,42 @@
+.footer {
+  background: #05070d;
+  color: #9ca3af;
+  text-align: center;
+}
+
+/* TOP AREA */
+.footer-top {
+  padding: 80px 20px 60px;
+}
+
+.footer-title {
+  font-size: 18px;
+  margin-bottom: 20px;
+  color: #cbd5e1;
+}
+
+/* ICONS */
+.footer-icons {
+  display: flex;
+  justify-content: center;
+  gap: 26px;
+}
+
+.footer-icons a {
+  font-size: 26px;
+  color: #9ca3af;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.footer-icons a:hover {
+  color: #ffffff;
+  transform: translateY(-3px);
+}
+
+/* BOTTOM BAR */
+.footer-bottom {
+  background: rgba(255, 255, 255, 0.04);
+  padding: 18px 10px;
+  font-size: 14px;
+  color: #9ca3af;
+}

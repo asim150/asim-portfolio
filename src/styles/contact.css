@@ -1,0 +1,46 @@
+.contact {
+  padding: 100px 80px;
+  background: #05070d;
+  color: #e5e7eb;
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: 36px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.contact-underline {
+  width: 90px;
+  height: 3px;
+  background: #9ca3af;
+  margin: 0 auto 40px;
+  border-radius: 10px;
+}
+
+.contact-text {
+  max-width: 700px;
+  margin: 0 auto 40px;
+  font-size: 18px;
+  line-height: 1.7;
+  color: #cbd5e1;
+}
+
+/* BUTTON */
+.contact-btn {
+  display: inline-block;
+  padding: 16px 34px;
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.contact-btn:hover {
+  background: rgba(255, 255, 255, 0.15);
+  transform: translateY(-3px);
+}

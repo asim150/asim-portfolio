@@ -1,0 +1,194 @@
+.hero {
+  position: relative;
+ 
+  padding: 120px 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #05070d;
+  overflow: hidden;
+  color: white;
+}
+
+/* TOP SPOTLIGHT */
+.spotlight {
+  position: absolute;
+  top: -200px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 900px;
+  height: 600px;
+  background: radial-gradient(
+    ellipse at top,
+    rgba(255, 255, 255, 0.18),
+    transparent 70%
+  );
+  filter: blur(60px);
+  pointer-events: none;
+}
+
+/* LEFT SIDE */
+.hero-left {
+  max-width: 560px;
+  z-index: 2;
+}
+.profile-img {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 22px;
+  border: 2px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 0 18px rgba(255, 255, 255, 0.15);
+}
+
+
+
+.open-line {
+  font-size: 15px;
+  color: #9ca3af;
+  margin-bottom: 6px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.role {
+  font-size: 20px;
+  font-weight: 500;
+  color: #e5e7eb;
+  margin-bottom: 16px;
+}
+
+.fade {
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.fade.hide {
+  opacity: 0;
+  transform: translateY(6px);
+}
+
+
+.hero-left h1 {
+  font-size: 60px;
+  font-weight: 700;
+  line-height: 1.05;
+  margin-bottom: 24px;
+}
+
+.hero-left h1 span {
+  color: white;
+}
+
+.description {
+  color: #cbd5e1;
+  font-size: 17px;
+  line-height: 1.75;
+  max-width: 540px;
+}
+
+
+/* BUTTONS */
+.buttons {
+  margin-top: 34px;
+  display: flex;
+  gap: 18px;
+}
+
+.btn {
+  padding: 14px 26px;
+  border-radius: 30px;
+  font-size: 14px;
+  cursor: pointer;
+  border: none;
+}
+
+.primary {
+  background: #111827;
+  color: white;
+  border: 1px solid #1f2937;
+}
+
+.primary:hover {
+  background: #1f2937;
+}
+
+.secondary {
+  background: transparent;
+  color: #e5e7eb;
+  border: 1px solid #1f2937;
+}
+
+/* RIGHT SIDE FLOATING ICONS */
+.hero-right {
+  position: relative;
+  width: 400px;
+  height: 400px;
+}
+
+.icon {
+  position: absolute;
+  font-size: 20px;
+  opacity: 0.85;
+  animation: float 6s ease-in-out infinite;
+}
+
+/* ICON POSITIONS (MATCH REFERENCE FEEL) */
+.react {
+  top: 40px;
+  left: 120px;
+  color: #61dafb;
+}
+
+.js {
+  top: 160px;
+  left: 260px;
+  color: #facc15;
+  animation-delay: 1s;
+}
+
+.node {
+  top: 260px;
+  left: 200px;
+  color: #22c55e;
+  animation-delay: 2s;
+}
+
+.mongo {
+  top: 200px;
+  left: 60px;
+  color: #16a34a;
+  animation-delay: 3s;
+}
+
+.python {
+  top: 80px;
+  left: 260px;
+  color: #60a5fa;
+  animation-delay: 4s;
+}
+
+.css {
+  top: 300px;
+  left: 120px;
+  color: #38bdf8;
+  animation-delay: 5s;
+}
+
+/* FLOAT ANIMATION */
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-14px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}

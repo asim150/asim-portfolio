@@ -1,0 +1,162 @@
+/* ===============================
+   EXPERIENCE & EDUCATION
+================================ */
+.experience {
+  padding: 60px 80px;
+  background: #05070d;
+  color: #e5e7eb;
+}
+
+/* TITLE */
+.experience h2 {
+  text-align: center;
+  font-size: 36px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.exp-underline {
+  width: 90px;
+  height: 3px;
+  background: #9ca3af;
+  margin: 0 auto 70px;
+  border-radius: 10px;
+}
+
+/* CONTAINER */
+.exp-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding-left: 70px; /* shift content right */
+}
+
+/* SECTION BLOCK */
+.exp-block {
+  margin-bottom: 80px;
+}
+
+/* SECTION TITLES */
+.exp-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 30px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.exp-title.blue {
+  color: #60a5fa;
+}
+
+.exp-title.purple {
+  color: #a78bfa;
+}
+
+/* ===============================
+   TIMELINE
+================================ */
+.timeline {
+  position: relative;
+  padding-left: 60px; /* space for line + dot */
+}
+
+/* VERTICAL LINE */
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 20px;               /* line center */
+  top: 0;
+  width: 2px;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* ITEM */
+.timeline-item {
+  position: relative;
+  margin-bottom: 40px;
+}
+
+/* DOT – PERFECTLY ON THE LINE */
+.dot {
+  position: absolute;
+  left: -39px;               /* SAME as line */
+  top: -2px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  transform: translateX(-50%);
+}
+
+.dot.blue {
+  background: #60a5fa;
+}
+
+.dot.purple {
+  background: #a78bfa;
+}
+
+/* ===============================
+   CONTENT
+================================ */
+.timeline-content h4 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.timeline-content ul {
+  margin-top: 14px;
+  padding-left: 18px;
+}
+
+.timeline-content ul li {
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 10px;
+  color: #cbd5e1;
+}
+
+.place {
+  font-size: 15px;
+  color: #cbd5e1;
+  margin-bottom: 4px;
+}
+
+.date {
+  font-size: 14px;
+  color: #9ca3af;
+}
+
+.purple-text {
+  color: #a78bfa;
+}
+
+/* ===============================
+   RESPONSIVE (CLEAN & MERGED)
+================================ */
+@media (max-width: 768px) {
+  .experience {
+    padding: 60px 24px;
+  }
+
+  .exp-container {
+    padding-left: 12px;
+  }
+
+  .timeline {
+    padding-left: 44px;
+  }
+
+  .timeline::before {
+    left: 14px;
+  }
+
+  .dot {
+    left: 14px;
+  }
+}
+.title-text {
+  margin-left: 50px; /* moves Experience / Education text right */
+}

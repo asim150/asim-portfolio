@@ -1,0 +1,142 @@
+.projects {
+  padding: 80px 80px 60px;
+  background: #05070d;
+  color: #e5e7eb;
+  text-align: center;
+}
+
+.projects h2 {
+  font-size: 36px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.projects-underline {
+  width: 90px;
+  height: 3px;
+  background: #9ca3af;
+  margin: 0 auto 60px;
+  border-radius: 10px;
+}
+
+/* GRID */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* FLIP CARD */
+.project-card {
+  perspective: 1200px;
+}
+
+.project-inner {
+  position: relative;
+  width: 100%;
+  height: 360px;
+  transform-style: preserve-3d;
+  transition: transform 0.8s ease;
+}
+
+.project-card:hover .project-inner {
+  transform: rotateY(180deg);
+}
+
+/* FRONT & BACK */
+.project-front,
+.project-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 16px;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  text-align: left;
+}
+
+/* IMAGE */
+.project-image {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 14px;
+}
+
+/* FRONT */
+.project-front {
+  display: flex;
+  flex-direction: column;
+}
+
+/* BACK */
+.project-back {
+  transform: rotateY(180deg);
+}
+
+.project-back h4 {
+  margin-bottom: 12px;
+}
+
+.project-back ul {
+  padding-left: 18px;
+}
+
+.project-back li {
+  font-size: 14px;
+  margin-bottom: 8px;
+  color: #cbd5e1;
+}
+
+/* TEXT */
+.project-front h3 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.highlight {
+  color: #60a5fa;
+}
+
+.project-type {
+  font-size: 13px;
+  color: #60a5fa;
+  margin-bottom: 10px;
+}
+
+.project-front p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #cbd5e1;
+  margin-bottom: 12px;
+}
+
+/* TECH STACK */
+.tech-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tech-stack span {
+  font-size: 12px;
+  padding: 4px 10px;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 6px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-inner {
+    height: 340px;
+  }
+}
